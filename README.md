@@ -1,5 +1,9 @@
 # Pasar Malam GP — Setir Bianglala
 
+[![make.fun · best-kart-racer-game-20261222-1600](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+[![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/slowwilly20/pasar-malam-gp/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+[![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/slowwilly20/pasar-malam-gp/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+
 A single-page, offline 3D kart racer set in an Indonesian night market (*pasar malam*).
 The hook: **you steer the whole market** — the stalls, the string lights and the
 ferris wheel (*bianglala*) lean and sway with your steering, and the ferris-wheel
@@ -9,7 +13,7 @@ go from dusk, to lamps-on, to a full neon finale with fireworks.
 ![Gate 1](https://img.shields.io/badge/gate-1%20passed-2de2e6)
 ![Gate 2](https://img.shields.io/badge/gate-2%20passed-ffb347)
 ![Gate 3](https://img.shields.io/badge/gate-3%20passed-ff3d8b)
-![Bounty](https://img.shields.io/badge/{owner}/pasar-malam-gp-bounty-ffd23f)
+![Bounty](https://img.shields.io/badge/slowwilly20/pasar-malam-gp-bounty-ffd23f)
 ![No build step](https://img.shields.io/badge/build-none%20(browser%20ES%20modules)-9b6bff)
 
 ## Features
